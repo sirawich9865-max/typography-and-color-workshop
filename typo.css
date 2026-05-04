@@ -1,0 +1,26 @@
+.head {
+    font-size: 20px;
+    color: blue;
+    font-family: sans-serif;
+}
+
+.category {
+font-size: 40px;
+font-weight: bold;
+color: black;
+text-align: start;
+font-family: 'Times New Roman', Times, serif;
+}
+
+.update {
+    font-size: 15px;
+    color: grey;
+}
+
+.font-choose {
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif
+    
+}
+/* workshop1 */
+
